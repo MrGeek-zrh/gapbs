@@ -22,6 +22,8 @@ $(RAW_GRAPH_DIR):
 .PHONY: bench-graphs
 bench-graphs: $(RAW_GRAPH_DIR) $(ALL_GRAPHS_WITH_PATHS)
 
+.PHONY: gen-twitter
+gen-twitter: ${RAW_GRAPH_DIR} ${GRAPH_DIR}/twitter.sg
 
 # Real-world
 
